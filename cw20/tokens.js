@@ -1701,4 +1701,12 @@ module.exports = {
       decimals: 6,
     },
   },
-};
+
+    terra1h9dg99v9nt22zsvd959cjtttmfp8x0paqtuegwecsjd3py2f9mqq5vrss3: {
+      protocol: "Isotropy Protocol",
+      symbol: "isLUNC",
+      name: "Isotropy Burned LUNC",
+      token: "terra1h9dg99v9nt22zsvd959cjtttmfp8x0paqtuegwecsjd3py2f9mqq5vrss3",
+      icon: "https://isotropy.pro/images/isLUNC_low.png",
+      decimals: 6,
+    },};
